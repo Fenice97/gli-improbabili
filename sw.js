@@ -1,4 +1,4 @@
-const CACHE = 'improbabili-v4';
+const CACHE = 'improbabili-v5';
 
 self.addEventListener('install', e => {
   e.waitUntil(
