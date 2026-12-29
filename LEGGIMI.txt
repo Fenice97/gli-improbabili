@@ -1,0 +1,6 @@
+1. Carica i file su un repository GitHub e attiva Pages. Senza configurazione Firebase funziona solo come demo locale.
+2. In Firebase crea un progetto, registra una web app e copia i valori di firebaseConfig in config.js.
+3. In Authentication abilita Email/password e crea manualmente due utenti. Copia i rispettivi UID nelle regole firestore.rules al posto dei segnaposto. Non inserire password nel repository.
+4. Crea Firestore in modalità produzione e pubblica le regole modificate nella scheda Rules. Non usare regole aperte. Aggiungi il dominio GitHub Pages ai domini autorizzati di Authentication se necessario.
+5. Carica config.js aggiornato su GitHub. Apri il sito e accedi con i due account su dispositivi diversi. Verifica che un terzo account non possa leggere o scrivere. Android: Chrome > Aggiungi a schermata Home. iPhone: Safari > Condividi > Aggiungi a schermata Home.
+Versione iniziale: aggiunta/eliminazione eventi, filtri, agenda mensile, spesa con spunta, temi. Non include ancora notifiche push, eventi ricorrenti o modifica eventi. Sincronizzazione da verificare dopo configurazione Firebase. La demo locale non viene trasferita nel database.
